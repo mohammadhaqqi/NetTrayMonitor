@@ -1,0 +1,6 @@
+build/
+*.pdb
+*.user
+.vs/
+bin/
+obj/
